@@ -4,17 +4,21 @@
 ```markdown
 ![Alt text](url)
 ```
+<br>
+
 **Insert an image using url:**
 ```markdown
 ![Indoor-Nav icon](https://github.com/uwp-se/Indoor-Navigation-Vue/blob/master/public/favicon.png)
 ```
 ![Indoor-Nav icon](https://github.com/uwp-se/Indoor-Navigation-Vue/blob/master/public/favicon.png)
+<br>
 
 **Insert an image using relative link:**
 ```markdown
-![Uploaded image](https://github.com/uwp-se/Indoor-Navigation-Vue/blob/master/public/favicon.png)
+![Uploaded image](images/github-octocat-image.png)
 ```
-
+![Uploaded image](images/github-octocat-image.png)
+<br>
 
 # Tables
 
