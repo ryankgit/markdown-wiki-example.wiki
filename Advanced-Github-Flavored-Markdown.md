@@ -15,9 +15,9 @@
 
 **Insert an image using relative link:**
 ```markdown
-![Uploaded image](images/github-octocat-image.png)
+![Github octocat icon](images/github-octocat-icon.png)
 ```
-![Uploaded image](images/github-octocat-image.png)
+![Github octocat icon](images/github-octocat-icon.png)
 <br>
 
 # Tables
