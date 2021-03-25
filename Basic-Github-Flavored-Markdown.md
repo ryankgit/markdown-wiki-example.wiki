@@ -1,1 +1,106 @@
-Basic Github Flavored Markdown
+# Headings
+
+```markdown
+# Largest heading
+## Second largest heading
+...
+###### Smallest heading
+```
+# Largest heading
+## Second largest heading
+###### Smallest heading
+<br>
+
+# Styling Text
+
+| Style        | Syntax         | Input         | Output         |
+| :------------ | :----------- | :----------- | :----------- |
+| Bold | `** **` or `__ __` | `**Bold text**` | **Bold text** |
+| Italic   | `* *` or `_ _` | `*Italicized text*` | *Italicized text* |
+| Strikethrough   | `~ ~` | `~Strikethrough text~` | ~Strikethrough text~ |
+| Bold and nested italic   | `** **` and `_ _` | `**Bold and _nested italic_ text**` | **Bold and _nested italic_ text** |
+| All bold and italic   | `*** ***` | `***All bold and italic text***` | ***All bold and italic text*** |
+<br>
+
+# Quoting Text
+
+**Quote text with a `>`:**
+~~~markdown
+> A program is never less than 90% complete and never more than 95% complete.
+~~~
+> A program is never less than 90% complete and never more than 95% complete.
+<br>
+
+# Quoting Code
+
+**Quote code inline with single backticks:**
+```
+You can quote `anything` inline with `single backticks`.
+```
+You can quote `anything` inline with `single backticks`.
+<br>
+<br>
+
+**Quote blocks of code with triple backticks:**
+<br>
+
+~~~
+```
+public static void main(String[] args){
+    // code goes here
+}
+```
+~~~
+```java
+public static void main(String[] args){
+    // code goes here
+}
+```
+<br>
+
+# Links
+
+**Create inline links by wrapping link text in `[ ]`, and then wrapping the URL in parentheses `( )`:**
+~~~markdown
+This is an inline link to [UWP's website](https://www.uwp.edu).
+~~~
+This is an inline link to [UWP's website](https://www.uwp.edu).  
+<br>
+
+# Lists
+
+**Create bulleted lists by preceding lines of text with `-` or `*`:**
+```markdown
+- first list item
+- second list item
+- third list item
+```
+- first list item
+- second list item
+- third list item
+<br>
+
+**Create numbered lists by preceding lines of text with a number with a `.`:**
+```markdown
+1. first list item
+1. second list item
+1. third list item
+```
+1. first list item
+1. second list item
+1. third list item
+<br>
+
+**Create nested lists by indenting list items below another item:**
+```markdown
+1. first list item
+   1. first nested item
+   1. second nested item
+      1. first nested-nested item
+1. second list item
+```
+1. first list item
+   1. first nested item
+   1. second nested item
+      1. first nested-nested item
+1. second list item
