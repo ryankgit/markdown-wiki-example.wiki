@@ -1,5 +1,6 @@
 # Headings
 
+**Precede text with 1-6 `#`'s to create headings:**
 ```markdown
 # Largest heading
 ## Second largest heading
@@ -17,6 +18,7 @@
 | :------------ | :----------- | :----------- | :----------- |
 | Bold | `** **` or `__ __` | `**Bold text**` | **Bold text** |
 | Italic   | `* *` or `_ _` | `*Italicized text*` | *Italicized text* |
+| Underline   | `<u> </u>` | `<u>Underlined text</u>` | <u>Underlined text</u> |
 | Strikethrough   | `~ ~` | `~Strikethrough text~` | ~Strikethrough text~ |
 | Bold and nested italic   | `** **` and `_ _` | `**Bold and _nested italic_ text**` | **Bold and _nested italic_ text** |
 | All bold and italic   | `*** ***` | `***All bold and italic text***` | ***All bold and italic text*** |
@@ -104,3 +106,4 @@ This is an inline link to [UWP's website](https://www.uwp.edu).
    1. second nested item
       1. first nested-nested item
 1. second list item
+<br>
