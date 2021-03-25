@@ -45,9 +45,24 @@ You can quote `anything` inline with `single backticks`.
 
 **Quote blocks of code with triple backticks:**
 <br>
-
 ~~~
 ```
+public static void main(String[] args){
+    // code goes here
+}
+```
+~~~
+```
+public static void main(String[] args){
+    // code goes here
+}
+```
+<br>
+
+**Quote blocks of code with triple backticks and the language for syntax highlighting:**
+<br>
+~~~
+```java
 public static void main(String[] args){
     // code goes here
 }
@@ -58,6 +73,8 @@ public static void main(String[] args){
     // code goes here
 }
 ```
+_See the list of code block supported languages [here](https://github.com/github/linguist/blob/master/lib/linguist/languages.yml)._
+<br>
 <br>
 
 # Links
