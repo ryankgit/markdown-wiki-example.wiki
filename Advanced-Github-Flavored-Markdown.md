@@ -11,6 +11,7 @@
 ![Indoor-Nav icon](https://github.com/uwp-se/Indoor-Navigation-Vue/blob/master/public/favicon.png)
 ```
 ![Indoor-Nav icon](https://github.com/uwp-se/Indoor-Navigation-Vue/blob/master/public/favicon.png)
+
 <br>
 
 **Insert an image using relative link:**
