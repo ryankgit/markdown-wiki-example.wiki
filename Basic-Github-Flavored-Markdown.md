@@ -124,3 +124,14 @@ This is an inline link to [UWP's website](https://www.uwp.edu).
       1. first nested-nested item
 1. second list item
 <br>
+
+**To create a task list, preface list items with a regular space character followed by `[ ]`. To mark a task as complete, use `[x]`:**
+```markdown
+- [ ] first task item
+- [ ] second task item
+- [X] third task item
+```
+- [ ] first task item
+- [ ] second task item
+- [X] third task item
+<br>
