@@ -10,15 +10,36 @@ You can edit wikis directly on GitHub, or you can edit wiki files locally. By de
 
 # Adding or editing wiki pages on Github
 
-1. Under your repository name, click `Wiki`.  
+1. **Under your repository name, click `Wiki`.**  
 ![repo ribbon](images/wiki/repo-tabs.png)
 
-1. In the upper-right corner click `New Page`  
+1. **In the upper-right corner click `New Page`.**  
 ![new page button](images/wiki/new-page.png)
 
+1. **Enter a title for your page.**
+![page title](images/wiki/new-page-title.png)  
+Do not use the `\ / : * ? " < > |` characters in wiki titles. Users on certain operating systems won't be able to work with filenames containing these characters.
+
+1. **Use the text editor to add content to the page.**
+![page text editor](images/wiki/text-editor.png)
+
+1. **Optionally enter an edit message.**
+![edit message](images/wiki/edit-message.png)
+
+1. **To commit your changes to the wiki, click `Save Page`.**
+![save page button](images/wiki/save-page.png)
 
 <br>
 
 # Adding or editing wiki pages locally
 
+**Format for wiki repo link:**  
+```
+https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.wiki.git
+```
+
+**Or, you can copy the wiki repo link to your clipboard from here:**  
+![wiki-copy](images/wiki/clone-locally.png)
+
 <br>
+Once you have cloned the wiki, you can add new files, edit existing ones, and commit your changes. You and your collaborators can create branches when working on wikis, but only changes pushed to the default branch will be made live and available to your readers.  
