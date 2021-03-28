@@ -8,17 +8,17 @@
 
 **Insert an image using absolute path:**
 ```markdown
-![Indoor-Nav icon](https://github.com/uwp-se/Indoor-Navigation-Vue/blob/master/public/favicon.png)
+![Absolute path icon](https://icons-for-free.com/iconfiles/png/128/coding+development+github+program+programming+icon-1320192727228320913.png)
 ```
-![Indoor-Nav icon](https://github.com/uwp-se/Indoor-Navigation-Vue/blob/master/public/favicon.png)
+![Absolute path icon](https://icons-for-free.com/iconfiles/png/128/coding+development+github+program+programming+icon-1320192727228320913.png)
 
 <br>
 
 **Insert an image using relative path:**
 ```markdown
-![Github octocat icon](images/github-octocat-icon.png)
+![Relative path icon](images/github-octocat-icon.png)
 ```
-![Github octocat icon](images/github-octocat-icon.png)
+![Relative path icon](images/github-octocat-icon.png)
 
 In order to insert using a relative link, the image must be committed to the `.wiki` repo.  
 ![Relative image file location](images/image-upload-example.png)
