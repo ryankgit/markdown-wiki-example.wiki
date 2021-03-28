@@ -41,5 +41,4 @@ https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.wiki.git
 **Or, you can copy the wiki repo link to your clipboard from here:**  
 ![wiki-copy](images/wiki/clone-locally.png)
 
-<br>
 Once you have cloned the wiki, you can add new files, edit existing ones, and commit your changes. You and your collaborators can create branches when working on wikis, but only changes pushed to the default branch will be made live and available to your readers.  
