@@ -27,7 +27,7 @@ Do not use the `\ / : * ? " < > |` characters in wiki titles. Users on certain o
 1. **Optionally enter an edit message.**
 ![edit message](images/wiki/edit-message.png)
 
-1. **To commit your changes to the wiki, click `Save Page`.**
+1. **To commit your changes to the wiki, click `Save Page`.**  
 ![save page button](images/wiki/save-page.png)
 
 <br>
