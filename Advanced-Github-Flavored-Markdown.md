@@ -6,7 +6,7 @@
 ```
 <br>
 
-**Insert an image using url:**
+**Insert an image using absolute path:**
 ```markdown
 ![Indoor-Nav icon](https://github.com/uwp-se/Indoor-Navigation-Vue/blob/master/public/favicon.png)
 ```
@@ -14,7 +14,7 @@
 
 <br>
 
-**Insert an image using relative link:**
+**Insert an image using relative path:**
 ```markdown
 ![Github octocat icon](images/github-octocat-icon.png)
 ```
@@ -40,5 +40,3 @@ data     | data     | data
 data     | data     | data  
 data     | data     | data  
 <br>
-
-# Other Links (issues, SHAs, wiki pages, etc)
