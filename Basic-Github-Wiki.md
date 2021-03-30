@@ -16,15 +16,14 @@ You can edit wikis directly on GitHub, or you can edit wiki files locally. By de
 1. **In the upper-right corner click `New Page`.**  
 ![new page button](images/wiki/new-page.png)
 
-1. **Enter a title for your page.**
+1. **Enter a title for your page.**  
 ![page title](images/wiki/new-page-title.png)  
-Do not use the `\ / : * ? " < > |` characters in wiki titles. Users on certain operating systems won't be able to work with filenames containing these characters.
-<br>
+Do not use the `\ / : * ? " < > |` characters in wiki titles. Users on certain operating systems won't be able to work with filenames containing these characters.  
 
-1. **Use the text editor to add content to the page.**
+1. **Use the text editor to add content to the page.**  
 ![page text editor](images/wiki/text-editor.png)
 
-1. **Optionally enter an edit message.**
+1. **Optionally enter an edit message.**  
 ![edit message](images/wiki/edit-message.png)
 
 1. **To commit your changes to the wiki, click `Save Page`.**  
