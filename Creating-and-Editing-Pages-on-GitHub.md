@@ -1,5 +1,3 @@
-# Adding or editing wiki pages on GitHub
-
 1. **Under your repository name, click `Wiki`.**  
 ![repo ribbon](images/wiki/repo-tabs.png)
 
@@ -18,6 +16,18 @@ Do not use the `\ / : * ? " < > |` characters in wiki titles. Users on certain o
 
 1. **To commit your changes to the wiki, click `Save Page`.**  
 ![save page button](images/wiki/save-page.png)
+
+<br>
+
+***
+
+The advantage of creating and editing pages on GitHub (verse locally) is GitHub's built-in text-editor shortcut ribbon. 
+
+![text editor formatting shortcuts](images/wiki/formatting-short-cuts.png)
+
+You can use the shortcut ribbon to quickly apply formatting to text, insert links/images, and build lists. You can also change the edit mode, if you want to write in a different markup language.
+
+![edit modes](images/wiki/edit-modes.png)
 
 <br>
 
