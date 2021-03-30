@@ -21,11 +21,11 @@ This is a link to the [Advanced GitHub Flavored Markdown page](Advanced-GitHub-F
 ~~~markdown
 This is a link to the [Images Heading](#images).
 ~~~
-This is a link to the [Images Heading](Advanced-GitHub-Flavored-Markdown#images).
+This is a link to the [Images Heading](#images).
 ***
 
 
-This is a link to the [Images Heading](#images).
+This is a link to the [basic](advanced-github-flavored-markdown#styling-text).
 
 # Images
 
