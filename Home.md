@@ -13,7 +13,8 @@ The Sidebar is pinned to the right-hand side of each page on the Wiki. It is use
   - [Example Table of Contents](Example-Table-of-Contents) - Combines topics discussed on the Basic and Advanced GitHub Flavored Markdown pages to create a table of contents for a wiki page.
 - **GitHub Wiki**
   - [Introduction](Introduction) - Introduces GitHub Wikis. Why you should use them and what should go on them.
-  - [Creating and Editing Pages](Creating-Pages) - How to create and edit Wiki pages, on GitHub and locally.
+  - [Creating and Editing Pages on GitHub](Creating-and-Editing-Pages-on-GitHub) - How to create and edit Wiki pages on GitHub.
+  - [Creating and Editing Pages Locally](Creating-and-Editing-Pages-Locally) - How to create and edit Wiki pages locally.
 
 
 ## Footer
