@@ -21,6 +21,8 @@ Do not use the `\ / : * ? " < > |` characters in wiki titles. Users on certain o
 
 ***
 
+# Shortcut ribbon
+
 The advantage of creating and editing pages on GitHub (verse locally) is GitHub's built-in text-editor shortcut ribbon. 
 
 ![text editor formatting shortcuts](images/wiki/formatting-shortcuts.png)
