@@ -57,7 +57,7 @@ This is a link to the [Styling Text heading on the Basic GitHub Flavored Markdow
 ```
 ![Relative path icon](images/github-octocat-icon.png)
 
-In order to insert using a relative link, the image must be committed to the `.wiki` repo.  
+_In order to insert using a relative link, the image must be committed to the `.wiki` repo._  
 ![Relative image file location](images/image-upload-example.png)
 
 <br>
