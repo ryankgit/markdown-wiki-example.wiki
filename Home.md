@@ -1,8 +1,6 @@
-# Welcome to the `markdown-wiki-example` wiki!
-
 The purpose of this wiki is to showcase practical examples of Github Flavored Markdown and Github Repo Wikis.
 
-The wiki is structured as follows:
+**The wiki is structured as follows:**
 
 ## Sidebar
 The Sidebar is pinned to the right-hand side of each page on the Wiki. It is used for navigating between Wiki pages.
