@@ -6,4 +6,5 @@
   - [Example Table of Contents](Example-Table-of-Contents)
 - **GitHub Wiki**
   - [Introduction](Introduction)
-  - [Creating and Editing Pages](Creating-Pages)
+  - [Creating and Editing Pages on GitHub](Creating-and-Editing-Pages-on-GitHub)
+  - [Creating and Editing Pages Locally](Creating-and-Editing-Pages-Locally)
