@@ -5,5 +5,5 @@
   - [Advanced](Advanced-GitHub-Flavored-Markdown)
   - [Example Table of Contents](Example-Table-of-Contents)
 - **GitHub Wiki**
-  - [Basic](Basic-GitHub-Wiki)
-  - [Advanced](Advanced-GitHub-Wiki)
+  - [Introduction](Introduction)
+  - [Creating and Editing Pages](Creating-Pages)
