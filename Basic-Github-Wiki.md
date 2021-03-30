@@ -8,7 +8,7 @@ You can edit wikis directly on GitHub, or you can edit wiki files locally. By de
 
 ***
 
-# Adding or editing wiki pages on Github
+# Adding or editing wiki pages on GitHub
 
 1. **Under your repository name, click `Wiki`.**  
 ![repo ribbon](images/wiki/repo-tabs.png)
