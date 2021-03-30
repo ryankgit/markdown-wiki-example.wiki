@@ -24,10 +24,8 @@ Once you have cloned a Wiki, you can add new files, edit existing ones, and comm
 
 ![Markdown All in One extension](images/wiki/markdown-all-in-one.png)
 
-[Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one) is a Visual Studio Code extension for "all you need to write Markdown" (keyboard shortcuts, table of contents, auto preview and more). Markdown All in One provides features GitHub's page text editor does not - namely shortcuts to format tables and create automatically-updating tables of contents. 
+[Markdown All in One](https://github.com/jpgls/vscode-mdx) is a Visual Studio Code extension for "all you need to write Markdown" (keyboard shortcuts, table of contents, auto preview and more). Markdown All in One provides features GitHub's page text editor does not - namely shortcuts to format tables and create automatically-updating tables of contents. 
 
-![table format shortcut](https://raw.githubusercontent.com/yzhang-gh/vscode-markdown/master/images/gifs/table-formatter.gif)
+<br>
 
-
-
-
+***
