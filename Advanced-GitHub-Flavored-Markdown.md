@@ -13,9 +13,9 @@ This is a link to [UWP's website](https://www.uwp.edu).
 
 #### Link to internal wiki page:
 ~~~markdown
-This is a link to the [Advanced GitHub Flavored Markdown page](advanced-github-flavored-markdown).
+This is a link to the [Basic GitHub Flavored Markdown page](basic-github-flavored-markdown).
 ~~~
-This is a link to the [Advanced GitHub Flavored Markdown page](Advanced-GitHub-Flavored-Markdown).  
+This is a link to the [Basic GitHub Flavored Markdown page](Basic-GitHub-Flavored-Markdown).  
 
 #### Link to internal wiki heading:
 ~~~markdown
