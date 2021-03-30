@@ -10,7 +10,8 @@
 # Largest heading
 ## Second largest heading
 ###### Smallest heading
-<br>
+
+***
 
 # Styling Text
 
@@ -22,7 +23,7 @@
 | Strikethrough   | `~ ~` | `~Strikethrough text~` | ~Strikethrough text~ |
 | Bold and nested italic   | `** **` and `_ _` | `**Bold and _nested italic_ text**` | **Bold and _nested italic_ text** |
 | All bold and italic   | `*** ***` | `***All bold and italic text***` | ***All bold and italic text*** |
-<br>
+***
 
 # Quoting Text
 
@@ -31,7 +32,7 @@
 > A program is never less than 90% complete and never more than 95% complete.
 ~~~
 > A program is never less than 90% complete and never more than 95% complete.
-<br>
+***
 
 # Quoting Code
 
@@ -75,7 +76,7 @@ public static void main(String[] args){
 ```
 _See the list of code block supported languages [here](https://github.com/github/linguist/blob/master/lib/linguist/languages.yml)._
 <br>
-<br>
+***
 
 # Links
 
@@ -84,7 +85,7 @@ _See the list of code block supported languages [here](https://github.com/github
 This is an inline link to [UWP's website](https://www.uwp.edu).
 ~~~
 This is an inline link to [UWP's website](https://www.uwp.edu).  
-<br>
+***
 
 # Lists
 
