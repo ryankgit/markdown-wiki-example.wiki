@@ -25,7 +25,7 @@ This is a link to the [Images Heading](#images).
 ***
 
 
-This is a link to the [basic](advanced-github-flavored-markdown#styling-text).
+This is a link to the [basic](basic-github-flavored-markdown#styling-text).
 
 # Images
 
