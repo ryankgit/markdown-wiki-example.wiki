@@ -22,7 +22,7 @@
 
 In order to insert using a relative link, the image must be committed to the `.wiki` repo.  
 ![Relative image file location](images/image-upload-example.png)
-<br>
+***
 
 # Tables
 
