@@ -1,8 +1,8 @@
 - **Home**
   - [Wiki Home Page](Home)
-- **Github Flavored Markdown**
-  - [Basic](Basic-Github-Flavored-Markdown)
-  - [Advanced](Advanced-Github-Flavored-Markdown)
-- **Github Wiki**
-  - [Basic](Basic-Github-Wiki)
-  - [Advanced](Advanced-Github-Wiki)
+- **GitHub Flavored Markdown**
+  - [Basic](Basic-GitHub-Flavored-Markdown)
+  - [Advanced](Advanced-GitHub-Flavored-Markdown)
+- **GitHub Wiki**
+  - [Basic](Basic-GitHub-Wiki)
+  - [Advanced](Advanced-GitHub-Wiki)
