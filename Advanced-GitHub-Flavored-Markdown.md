@@ -2,30 +2,30 @@
 
 #### Format for inserting links:
 ```markdown
-[Alt text](url)
-```
-<br>
+[Alt text](URL)
+```  
 
-#### Insert a link using a url:
+#### Link to a URL:
 ~~~markdown
 This is a link to [UWP's website](https://www.uwp.edu).
 ~~~
 This is a link to [UWP's website](https://www.uwp.edu).  
-<br>
 
-#### Insert a link to other wiki pages:
+#### Link to internal wiki page:
 ~~~markdown
-This is a link to the [Advanced GitHub Flavored Markdown page](Advanced-GitHub-Flavored-Markdown).
+This is a link to the [Advanced GitHub Flavored Markdown page](advanced-github-flavored-markdown).
 ~~~
-This is a link to the [Advanced GitHub Flavored Markdown page](Advanced-GitHub-Flavored-Markdown).
-<br>
+This is a link to the [Advanced GitHub Flavored Markdown page](Advanced-GitHub-Flavored-Markdown).  
 
-#### Insert a link to Heading Anchors:
+#### Link to internal wiki heading:
 ~~~markdown
 This is a link to the [Images Heading](#images).
 ~~~
-This is a link to the [Images Heading](#images).
+This is a link to the [Images Heading](Advanced-GitHub-Flavored-Markdown#images).
 ***
+
+
+This is a link to the [Images Heading](#images).
 
 # Images
 
