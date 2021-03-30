@@ -36,10 +36,10 @@
 # Quoting Code
 
 **Quote code inline with single backticks:**
+```markdown
+A program is never less than `90%` complete and never more than `95%` complete.
 ```
-You can quote `anything` inline with `single backticks`.
-```
-You can quote `anything` inline with `single backticks`.
+A program is never less than `90%` complete and never more than `95%` complete.
 <br>
 <br>
 
