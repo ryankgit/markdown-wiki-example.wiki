@@ -12,8 +12,8 @@ The Sidebar is pinned to the right-hand side of each page on the Wiki. It is use
   - [Advanced](Advanced-GitHub-Flavored-Markdown) - Covers more advanced features of GitHub Flavored Markdown, including links, images, and tables.
   - [Example Table of Contents](Example-Table-of-Contents) - Combines topics discussed on the Basic and Advanced GitHub Flavored Markdown pages to create a table of contents for a wiki page.
 - **GitHub Wiki**
-  - [Basic](Basic-GitHub-Wiki) - 
-  - [Advanced](Advanced-GitHub-Wiki) - 
+  - [Introduction](Introduction) - Introduces GitHub Wikis. Why you should use them and what should go on them.
+  - [Creating and Editing Pages](Creating-Pages) - How to create and edit Wiki pages, on GitHub and locally.
 
 
 ## Footer
