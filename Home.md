@@ -8,8 +8,8 @@ The Sidebar is pinned to the right-hand side of each page on the Wiki. It is use
 - **Home**
   - [Wiki Home Page](Home) - Wiki landing page. You are here.
 - **GitHub Flavored Markdown**
-  - [Basic](Basic-GitHub-Flavored-Markdown) - Introduces the basics of GitHub Flavored Markdown. Includes text formatting, quotes, links, and lists.
-  - [Advanced](Advanced-GitHub-Flavored-Markdown) - Covers more advanced features of GitHub Flavored Markdown. Includes images and tables.
+  - [Basic](Basic-GitHub-Flavored-Markdown) - Introduces the basics of GitHub Flavored Markdown, including text formatting, quotes, and lists.
+  - [Advanced](Advanced-GitHub-Flavored-Markdown) - Covers more advanced features of GitHub Flavored Markdown, including links, images, and tables.
 - **GitHub Wiki**
   - [Basic](Basic-GitHub-Wiki) - 
   - [Advanced](Advanced-GitHub-Wiki) - 
