@@ -59,6 +59,9 @@ This is a link to the [Styling Text heading on the Basic GitHub Flavored Markdow
 
 In order to insert using a relative link, the image must be committed to the `.wiki` repo.  
 ![Relative image file location](images/image-upload-example.png)
+
+<br>
+
 ***
 
 # Tables
@@ -77,3 +80,5 @@ data     | data     | data
 data     | data     | data  
 data     | data     | data  
 <br>
+
+***
