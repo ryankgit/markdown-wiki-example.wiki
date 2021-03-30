@@ -78,15 +78,6 @@ _See the list of code block supported languages [here](https://github.com/github
 <br>
 ***
 
-# Links
-
-**Create inline links by wrapping link text in `[ ]`, and then wrapping the URL in parentheses `( )`:**
-~~~markdown
-This is an inline link to [UWP's website](https://www.uwp.edu).
-~~~
-This is an inline link to [UWP's website](https://www.uwp.edu).  
-***
-
 # Lists
 
 **Create bulleted lists by preceding lines of text with `-` or `*`:**
