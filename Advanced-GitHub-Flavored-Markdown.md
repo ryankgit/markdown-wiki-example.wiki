@@ -39,7 +39,7 @@ This is a link to the [Styling Text heading on the Basic GitHub Flavored Markdow
 
 #### Format for inserting images (or GIFs):
 ```markdown
-![Alt text](url)
+![Alt text](URL)
 ```
 <br>
 
