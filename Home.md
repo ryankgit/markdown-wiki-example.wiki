@@ -20,6 +20,6 @@ The Sidebar is pinned to the right-hand side of each page on the Wiki. It is use
 The Footer is pinned to the bottom of each page on the Wiki. It contains links to additional GitHub Flavored Markdown and GitHub Wiki resources.
 
 - **Further Reading**
-  - [GitHub Markdown Cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf) - Handy `pdf` reference for Markdown and GitHub Flavored Markdown syntax.
-  - [About GitHub Wikis](https://docs.github.com/en/github/building-a-strong-community/about-wikis) - GitHub documentation for Wikis.
+  - [Markdown Cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf) - Handy `pdf` reference for Markdown and GitHub Flavored Markdown syntax.
+  - [GitHub Wiki Documentation](https://docs.github.com/en/github/building-a-strong-community/about-wikis) - GitHub documentation for Wikis.
 
