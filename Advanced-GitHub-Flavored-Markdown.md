@@ -4,28 +4,36 @@
 ```markdown
 [Alt text](URL)
 ```  
+<br>
 
 #### Link to a URL:
 ~~~markdown
 This is a link to [UWP's website](https://www.uwp.edu).
 ~~~
 This is a link to [UWP's website](https://www.uwp.edu).  
+<br>
 
 #### Link to internal wiki page:
 ~~~markdown
 This is a link to the [Basic GitHub Flavored Markdown page](basic-github-flavored-markdown).
 ~~~
 This is a link to the [Basic GitHub Flavored Markdown page](Basic-GitHub-Flavored-Markdown).  
+<br>
 
-#### Link to internal wiki heading:
+#### Link to specific internal wiki heading:
 ~~~markdown
 This is a link to the [Images Heading](#images).
 ~~~
-This is a link to the [Images Heading](#images).
+This is a link to the [Images Heading](#images).  
+<br>
+
+#### Link to specific heading on internal wiki page:
+~~~markdown
+This is a link to the [Styling Text heading on the Basic GitHub Flavored Markdown page](basic-github-flavored-markdown#styling-text).
+~~~
+This is a link to the [Styling Text heading on the Basic GitHub Flavored Markdown page](basic-github-flavored-markdown#styling-text).  
+<br>
 ***
-
-
-This is a link to the [basic](basic-github-flavored-markdown#styling-text).
 
 # Images
 
