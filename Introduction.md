@@ -1,4 +1,4 @@
-!(enable the wiki in settings)[images/wiki/enable-wiki.png]
+![enable the wiki in settings](images/wiki/enable-wiki.png)
 
 Every GitHub repository comes equipped with a section for hosting documentation, called a wiki.
 
