@@ -1,9 +1,9 @@
 The purpose of this wiki is to showcase practical examples of GitHub Flavored Markdown and GitHub Repo Wikis.
 
-**The wiki is structured as follows:**
+## Key wiki components
 
-## Sidebar
-The Sidebar is pinned to the right-hand side of each page on the Wiki. It is used for navigating between Wiki pages.
+### Sidebar
+The Sidebar is pinned to the right-hand side of each page on the Wiki. In this case, it is used for navigating between Wiki pages.
 
 - **Home**
   - [Wiki Home Page](Home) - Wiki landing page. You are here.
@@ -17,7 +17,7 @@ The Sidebar is pinned to the right-hand side of each page on the Wiki. It is use
   - [Creating and Editing Pages Locally](Creating-and-Editing-Pages-Locally) - How to create and edit Wiki pages locally.
 
 
-## Footer
+### Footer
 The Footer is pinned to the bottom of each page on the Wiki. It contains links to additional GitHub Flavored Markdown and GitHub Wiki resources.
 
 - **Further Reading**
