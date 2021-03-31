@@ -81,7 +81,7 @@ data     | data     | data
 data     | data     | data  
 <br>
 
-***
+#### Tables don't always look nice:
 
 ![example table](images/example-table.png)
 
