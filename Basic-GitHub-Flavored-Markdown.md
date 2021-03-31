@@ -138,3 +138,38 @@ _See the list of code block supported languages [here](https://github.com/github
 <br>
 
 ***
+
+# Misc
+
+#### Append lines of text with two spaces to force a new line:
+```
+This is a line of text with no spaces after it.
+This is another line of text.
+```
+This is a line of text with no spaces after it.
+This is another line of text.  
+
+<br>
+
+```
+This is a line of text with two spaces after it.  
+This is another line of text.
+```
+This is a line of text with two spaces after it.  
+This is another line of text.
+
+<br>
+
+#### Embed html:
+You can embed (some) html tags in GitHub Flavored Markdown; `<br>` tags have proven valuable for formatting.
+
+_See this [article](https://daringfireball.net/projects/markdown/syntax#html) for more information on which tags are allowed._
+
+<br>
+
+#### Insert line breaks with `***`:
+```markdown
+***
+```
+
+***
