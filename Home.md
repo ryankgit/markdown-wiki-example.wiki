@@ -6,7 +6,7 @@ The purpose of this wiki is to showcase practical examples of GitHub Flavored Ma
 The Sidebar is pinned to the right-hand side of each page on the Wiki. In this case, it is used for navigating between Wiki pages.
 
 - **Home**
-  - [Wiki Home Page](Home) - Wiki landing page. You are here.
+  - [Wiki Home Page](Home) - Wiki landing page.
 - **GitHub Flavored Markdown**
   - [Basic](Basic-GitHub-Flavored-Markdown) - Introduces the basics of GitHub Flavored Markdown, including text formatting, quotes, and lists.
   - [Advanced](Advanced-GitHub-Flavored-Markdown) - Covers more advanced features of GitHub Flavored Markdown, including links, images, and tables.
