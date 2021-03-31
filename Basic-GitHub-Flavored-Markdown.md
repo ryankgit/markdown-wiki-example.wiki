@@ -141,12 +141,13 @@ _See the list of code block supported languages [here](https://github.com/github
 
 # Misc
 
-#### Append lines of text with two spaces to force a new line:
+#### Append lines of text with two spaces or two returns to force a new line:
 ```
 This is a line of text with no spaces after it.
 This is another line of text.
 ```
 This is a line of text with no spaces after it.
+
 This is another line of text.  
 
 <br>
