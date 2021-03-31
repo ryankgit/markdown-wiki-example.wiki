@@ -82,3 +82,9 @@ data     | data     | data
 <br>
 
 ***
+
+![example table](images/example-table.png)
+
+<br>
+
+***
