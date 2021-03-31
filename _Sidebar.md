@@ -8,3 +8,4 @@
   - [Introduction](Introduction)
   - [Creating and Editing Pages on GitHub](Creating-and-Editing-Pages-on-GitHub)
   - [Creating and Editing Pages Locally](Creating-and-Editing-Pages-Locally)
+  - [Sidebars and Footers](Sidebars-and-Footers)
