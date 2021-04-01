@@ -64,7 +64,7 @@ By combining the [list](Basic-GitHub-Flavored-Markdown#lists) and [link](Advance
 
 ***
 
-_Note: As of 3/31/21 GitHub automatically creates a table of contents for README files, based on your headers. 
+_Note: As of 3/31/21 GitHub automatically creates a table of contents for README files based on the document's headers._ 
 
 ![github readme table of contents](images/readme-toc.PNG)
 
