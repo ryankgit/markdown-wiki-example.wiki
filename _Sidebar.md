@@ -11,6 +11,3 @@
   - [Creating and Editing Pages Locally](Creating-and-Editing-Pages-Locally)
   - [Sidebars and Footers](Wiki-Sidebars-and-Footers)
   - [Example Wiki](https://github.com/uwp-se/Indoor-Navigation-Vue/wiki)
-
-- **Test pages**
-  - [Test page](test-page)
