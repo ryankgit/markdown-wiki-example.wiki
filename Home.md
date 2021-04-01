@@ -1,10 +1,7 @@
 The purpose of this wiki is to showcase practical examples of GitHub Flavored Markdown and GitHub Repo Wikis.
 
-## Key wiki components
-
-### Sidebar
-The Sidebar is pinned to the right-hand side of each page on the Wiki. In this case, it is used for navigating between Wiki pages.
-
+### Please refer to the Sidebar for Wiki navigation.
+The Sidebar is divided into the following sections: 
 - **Home**
   - [Wiki Home Page](Home) - Wiki landing page.
 - **GitHub Flavored Markdown**
@@ -16,13 +13,7 @@ The Sidebar is pinned to the right-hand side of each page on the Wiki. In this c
   - [Creating and Editing Pages on GitHub](Creating-and-Editing-Pages-on-GitHub) - How to create and edit Wiki pages on GitHub.
   - [Creating and Editing Pages Locally](Creating-and-Editing-Pages-Locally) - How to create and edit Wiki pages locally.
   - [Sidebars and Footers](Sidebars-and-Footers) - Creating Sidebars and Footers on GitHub and locally.
-  - [Example Wiki](https://github.com/uwp-se/Indoor-Navigation-Vue/wiki) - Link to the Indoor-Navigation team Wiki.
+  - [Example Wiki](https://github.com/uwp-se/Indoor-Navigation-Vue/wiki) - Link to the Indoor-Navigation team Wiki for example purposes.
 
 
-### Footer
-The Footer is pinned to the bottom of each page on the Wiki. It contains links to additional GitHub Flavored Markdown and GitHub Wiki resources.
-
-- **Further Reading**
-  - [Markdown Cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf) - Handy `pdf` reference for Markdown and GitHub Flavored Markdown syntax.
-  - [GitHub Wiki Documentation](https://docs.github.com/en/github/building-a-strong-community/about-wikis) - GitHub documentation for Wikis.
-
+### Please refer to the Footer for additional resources regarding GitHub Flavored Markdown and Wikis.
