@@ -2,7 +2,7 @@
 
 #### Format for inserting links:
 ```markdown
-[Alt text](URL)
+[Display text](URL)
 ```  
 <br>
 
