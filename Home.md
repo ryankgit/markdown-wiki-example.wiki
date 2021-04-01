@@ -13,7 +13,7 @@ The Sidebar is divided into the following sections:
   - [Wiki Introduction](Wiki-Introduction) - Introduces GitHub Wikis. Why you should use them and what should go on them.
   - [Creating and Editing Pages on GitHub](Creating-and-Editing-Pages-on-GitHub) - How to create and edit Wiki pages on GitHub.
   - [Creating and Editing Pages Locally](Creating-and-Editing-Pages-Locally) - How to create and edit Wiki pages locally.
-  - [Wiki Sidebars and Footers](Wiki-Sidebars-and-Footers) - Creating Sidebars and Footers on GitHub and locally.
+  - [Wiki Sidebars and Footers](Wiki-Sidebars-and-Footers) - How to create Sidebars and Footers on GitHub and locally.
   - [Example Wiki](https://github.com/uwp-se/Indoor-Navigation-Vue/wiki) - Link to the Indoor-Navigation team Wiki for example purposes.
 
 
