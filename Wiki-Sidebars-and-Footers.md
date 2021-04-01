@@ -37,10 +37,10 @@
 # Creating a Sidebar or Footer locally
 
 #### Sidebar:
-Create a file named `_Sidebar.<extension>`.
+Create a file named `_Sidebar.md`.
 
 #### Footer:
-Create a file named `_Footer.<extension>`.
+Create a file named `_Footer.md`.
 
 <br>
 
