@@ -9,5 +9,5 @@
   - [Wiki Introduction](Wiki-Introduction)
   - [Creating and Editing Pages on GitHub](Creating-and-Editing-Pages-on-GitHub)
   - [Creating and Editing Pages Locally](Creating-and-Editing-Pages-Locally)
-  - [Sidebars and Footers](Sidebars-and-Footers)
+  - [Sidebars and Footers](Wiki-Sidebars-and-Footers)
   - [Example Wiki](https://github.com/uwp-se/Indoor-Navigation-Vue/wiki)
