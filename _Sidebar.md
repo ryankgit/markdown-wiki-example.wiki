@@ -2,8 +2,8 @@
   - [Wiki Home Page](Home)
 - **GitHub Flavored Markdown**
   - [GFM Introduction](GitHub-Flavored-Markdown-Introduction)
-  - [Basic](Basic-GitHub-Flavored-Markdown)
-  - [Advanced](Advanced-GitHub-Flavored-Markdown)
+  - [Basic GFM](Basic-GitHub-Flavored-Markdown)
+  - [Advanced GFM](Advanced-GitHub-Flavored-Markdown)
   - [Example Table of Contents](Example-Table-of-Contents)
 - **GitHub Wiki**
   - [Wiki Introduction](Wiki-Introduction)
