@@ -1,6 +1,6 @@
-![enable the wiki in settings](images/wiki/enable-wiki.png)
-
 Every GitHub repository comes equipped with a section for hosting documentation, called a wiki.
+
+![enable the wiki in settings](images/wiki/enable-wiki.png)
 
 If you create a wiki in a public repository, the wiki is available to the public. If you create a wiki in an internal or private repository, people with access to the repository can also access the wiki.
 
