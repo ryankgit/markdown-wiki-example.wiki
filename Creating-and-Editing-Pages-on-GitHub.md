@@ -1,7 +1,4 @@
-1. **Under your repository name, click `Wiki`.**  
-![repo ribbon](images/wiki/repo-tabs.png)
-
-1. **In the upper-right corner click `New Page`.**  
+1. **In the upper-right corner of any Wiki page, click `New Page`.**  
 ![new page button](images/wiki/new-page.png)
 
 1. **Enter a title for your page.**  
