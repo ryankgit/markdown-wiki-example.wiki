@@ -1,11 +1,12 @@
 - **Home**
   - [Wiki Home Page](Home)
 - **GitHub Flavored Markdown**
+  - [GitHub Flavored Markdown Introduction](GitHub-Flavored-Markdown-Introduction)
   - [Basic](Basic-GitHub-Flavored-Markdown)
   - [Advanced](Advanced-GitHub-Flavored-Markdown)
   - [Example Table of Contents](Example-Table-of-Contents)
 - **GitHub Wiki**
-  - [Introduction](Introduction)
+  - [Wiki Introduction](Wiki-Introduction)
   - [Creating and Editing Pages on GitHub](Creating-and-Editing-Pages-on-GitHub)
   - [Creating and Editing Pages Locally](Creating-and-Editing-Pages-Locally)
   - [Sidebars and Footers](Sidebars-and-Footers)
