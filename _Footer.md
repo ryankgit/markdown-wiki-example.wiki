@@ -1,3 +1,4 @@
 - **Further Reading**
   - [Markdown Cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf)
-  - [GitHub Wiki Documentation](https://docs.github.com/en/github/building-a-strong-community/about-wikis)
+  - [GitHub Basic Writing and Formatting Syntax Docs](https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)
+  - [GitHub Wiki Docs](https://docs.github.com/en/github/building-a-strong-community/about-wikis)
