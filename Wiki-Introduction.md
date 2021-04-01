@@ -12,7 +12,7 @@ You can edit wikis directly on GitHub, or you can edit wiki files locally. By de
 
 # Why setup your project's wiki?
 
-- Allows for easier navigation than just a `README.md` file.
+- Allows for easier navigation and better organization than a single `README.md` file.
 - Provides a place to share long-form content about your project.
 - Gives future contributors a central location to learn about your project.
 - It's easy to setup and maintain!
